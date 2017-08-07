@@ -1,3 +1,5 @@
+__Note: Running all of the migration steps takes some time, please be patient__
+
 These are the minimum steps required to be able to QA App Migrator stories.
 
 1. [Install `yarn`](https://yarnpkg.com/lang/en/docs/install/) (favour brew)
@@ -12,7 +14,5 @@ These are the minimum steps required to be able to QA App Migrator stories.
 App will be migrated from: /Users/svizzari/Code/zendesk/demo_apps/v1/basic_ticket_sample_app
 App will be migrated to: /Users/svizzari/Code/zendesk/zendesk_app_migrator/tmp/y0ZrCV
 ```
-
-__Note: Running all of the migration steps takes some time, please be patient__
 
 
