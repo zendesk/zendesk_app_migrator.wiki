@@ -8,7 +8,7 @@ Make sure your PR stays focused on a single feature. Don't change project config
 
 ### Make sure your code is clean
 
-Checkout the project style guide, make sure your code is conformant and clean. Remove any debugging lines (debuggers, console.log).
+Checkout the [project style guide](https://github.com/zendesk/zendesk_app_migrator/wiki/Style-Guide), make sure your code is conformant and clean. Remove any debugging lines (debuggers, console.log).
 
 ### Make sure you unit test your changes
 
