@@ -1,3 +1,5 @@
+_(Credit where credit is due, this Pull Request Guidelines wiki page mostly comes from the extremely sensible, and informative, [Yeoman.io](http://yeoman.io) Contribution Guide)_
+
 A Pull Request (PR) is the step where you submit patches to one of our repositories. To prevent any frustration, you should make sure to open an issue to discuss any new features before working on those features. This will prevent you from wasting time on a feature the core team doesn't see fit for the project scope and goals.
 
 Once you've worked on a feature or a bug, it is then time to send a PR. Make sure to follow these steps along the way to make sure your patch lands as soon as possible!
