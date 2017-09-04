@@ -18,15 +18,13 @@ Fixing a bug? Make sure you added a test reproducing the issue.
 
 ### Make sure tests pass
 
-All our projects' unit tests can be run by typing npm test at the root of the project. You may need to install dependencies like mocha, grunt or gulp.
+All our projects' unit tests can be run by typing `yarn test` at the root of the project. You may need to install dependencies like `mocha`, `chai`, or `sinon`.
 
 ### Keep your commit history short and clean
 
 In a large project, it is important to keep the git history clean and tidy. This helps to identify the causes of bugs and helps in identifying the best fixes.
 
 Keeping the history clean means making one commit per feature. It also means squashing every fix you make on your branch after team review.
-
-Are you wondering why it is important to keep the history clean? Read this article from Isaac Schlueter (ex Node.js Lead). Remember Git is an editor.
 
 ### Be descriptive
 
@@ -37,5 +35,3 @@ Write a convincing description of your PR and why we should land it.
 It is important for us to keep the core code clean and consistent. This means we're pretty hard on code review!
 
 Code reviews are the best way to improve ourselves as engineers. Don't take the reviews personally: they're there to help us improve.
-
-Read more about code reviews here.
