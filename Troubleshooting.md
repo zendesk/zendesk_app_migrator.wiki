@@ -11,5 +11,4 @@ Were you using Yarn?  NPM is currently a more stable approach to installing glob
 ### The migrate command failed at phase __
 Often the clue as to why the migrate command failed is logged as an error, and should be the first point of reference for understanding the problem.  Some general things to check might be:
 - Is `--path` pointing to a valid v1 app?  Perhaps test your v1 app using `zat validate` and/or `zat server`
-- 
 
